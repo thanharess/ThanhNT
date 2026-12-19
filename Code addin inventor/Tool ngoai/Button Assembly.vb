@@ -52,6 +52,8 @@ Namespace ToolInventor2020.Toolngoai
                     ASS_View.View_Representation.OnExecute(Context)
                 Case 20 ' Replace Component
                     Assembly.Buttons.caclenhlapghep.Ass_Part_Replace.OnExecute(Context)
+                Case 21 ' Chỉnh sửa Fx Part
+                    Assembly.Buttons.Part.Ass_Part_10.OnExecute(Context)
 
             End Select
         End Sub
@@ -62,7 +64,7 @@ Namespace ToolInventor2020.Toolngoai
             Using form As New Form()
                 form.Text = "Assembly Tools"
                 form.Width = 780
-                form.Height = 560
+                form.Height = 700
                 form.StartPosition = FormStartPosition.CenterScreen
                 form.FormBorderStyle = FormBorderStyle.FixedDialog
                 form.MaximizeBox = False
@@ -70,7 +72,7 @@ Namespace ToolInventor2020.Toolngoai
                 form.Tag = 0
 
                 Dim title As New Label() With {
-                    .Text = "Chọn lệnh Assembly (18 lệnh)",
+                    .Text = "Chọn lệnh Assembly (21 lệnh)",
                     .Left = 20, .Top = 10, .Width = 720, .Height = 26,
                     .Font = New System.Drawing.Font("Segoe UI", 11.0!, System.Drawing.FontStyle.Bold)
                 }
@@ -87,6 +89,7 @@ Namespace ToolInventor2020.Toolngoai
                 AddBtn(form, "8.  Trải ALL Sheetmetal", 325, 20, 8)
                 AddBtn(form, "9.  Save copy to replace part", 365, 20, 9)
                 AddBtn(form, "19. Xóa lỗi cắt Frame Handler", 405, 20, 19)
+                AddBtn(form, "21. Chỉnh sửa Fx Part", 445, 20, 21)
                 ' Cột 2
                 AddBtn(form, "10. Ẩn all plane part", 45, 400, 10)
                 AddBtn(form, "11. Lọc tấm, mua, Standard", 85, 400, 11)
@@ -100,7 +103,7 @@ Namespace ToolInventor2020.Toolngoai
                 AddBtn(form, "20. Replace Component", 405, 400, 20)
 
                 Dim cancel As New Button() With {
-                    .Text = "HỦY", .Left = 20, .Top = 460, .Width = 720, .Height = 32
+                    .Text = "HỦY", .Left = 20, .Top = 600, .Width = 720, .Height = 32
                 }
                 AddHandler cancel.Click, Sub() form.Close()
                 form.Controls.Add(cancel)

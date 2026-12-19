@@ -23,8 +23,8 @@ Namespace ToolInventor2020.Assembly.Buttons.Part
                     Ass_Part_9.OnExecute(Context)
                 Case 5
                     Ass_Part_8.OnExecute(Context)
-                    ' Case 6
-                    '   Ass_boctach_part_1f.OnExecute(Context)
+                Case 6
+                    Ass_Part_10.OnExecute(Context)
                     ' Case 7
                     '     Ass_boctach_part_1g.OnExecute(Context)
                     '  Case 8
@@ -56,7 +56,7 @@ Namespace ToolInventor2020.Assembly.Buttons.Part
                 AddMenuButton(form, "Xoá màu ghi đè lên part", 145, 3) 'ok
                 AddMenuButton(form, "Thay màu part", 195, 4) 'ok
                 AddMenuButton(form, "Thông số part", 245, 5) 'ok
-                'AddMenuButton(form, "All lever Bóc tách số lượng tổng tấm lọc part", 295, 6) ' ok
+                AddMenuButton(form, "Chỉnh sửa Fx Part", 295, 6) ' ok
                 'AddMenuButton(form, "All lever lọc các loại tấm. lọc part", 345, 7) 'ok
                 ' AddMenuButton(form, "All lever Bóc tách số lượng tổng cho PL, vật tư mua,.. lọc part", 395, 8) 'ok
 
