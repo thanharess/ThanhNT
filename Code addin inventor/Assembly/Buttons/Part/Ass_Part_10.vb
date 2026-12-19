@@ -68,7 +68,7 @@ Namespace ToolInventor2020.Assembly.Buttons.Part
                     oDoc.Update2(True)
                 Catch
                 End Try
-                MessageBox.Show("Đã cập nhật tham số cho Part: " & oPartDoc.DisplayName, "Chỉnh sửa tham số", MessageBoxButtons.OK, MessageBoxIcon.Information)
+                'MessageBox.Show("Đã cập nhật tham số cho Part: " & oPartDoc.DisplayName, "Chỉnh sửa tham số", MessageBoxButtons.OK, MessageBoxIcon.Information)
             Else
                 Try
                     oPartDoc.Update2(True)
